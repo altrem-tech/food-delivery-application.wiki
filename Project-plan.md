@@ -15,12 +15,12 @@
 
 **Milestone 4: Delivery Fee Calculation**
 * Develop logic for calculating delivery fees
-* Implement error handling
 
 **Milestone 5: REST Interface Implementation**
 * Design and implement REST controllers
 
 **Milestone 6: Testing and Refinement**
+* Implement error handling
 * Write unit tests
 * Fix any bugs
 * Document public methods and classes
